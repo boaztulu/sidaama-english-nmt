@@ -1,0 +1,1578 @@
+{
+ "test_modern.sid2eng": {
+  "E10_nllb600_oromo50k": {
+   "copied source": 0.0,
+   "wrong language": 0.0,
+   "repetition loop": 2.3,
+   "too short": 5.6,
+   "too long": 2.7,
+   "number mismatch": 4.3
+  },
+  "E1_nllb1.3": {
+   "copied source": 0.0,
+   "wrong language": 0.0,
+   "repetition loop": 0.5,
+   "too short": 4.2,
+   "too long": 2.9,
+   "number mismatch": 2.3
+  },
+  "E1_nllb3.3": {
+   "copied source": 0.0,
+   "wrong language": 0.0,
+   "repetition loop": 0.2,
+   "too short": 4.5,
+   "too long": 3.2,
+   "number mismatch": 3.1
+  },
+  "E1_nllb600": {
+   "copied source": 0.0,
+   "wrong language": 0.0,
+   "repetition loop": 1.1,
+   "too short": 4.9,
+   "too long": 2.7,
+   "number mismatch": 5.8
+  },
+  "E1_scratch": {
+   "copied source": 0.0,
+   "wrong language": 0.0,
+   "repetition loop": 2.9,
+   "too short": 7.8,
+   "too long": 6.7,
+   "number mismatch": 12.8
+  },
+  "E1lr_nllb1.3_lr1e-4": {
+   "copied source": 0.0,
+   "wrong language": 0.0,
+   "repetition loop": 0.4,
+   "too short": 4.7,
+   "too long": 2.5,
+   "number mismatch": 2.3
+  },
+  "E1lr_nllb1.3_lr2e-4": {
+   "copied source": 0.0,
+   "wrong language": 0.0,
+   "repetition loop": 0.5,
+   "too short": 5.1,
+   "too long": 2.2,
+   "number mismatch": 4.5
+  },
+  "E1lr_nllb3.3_lr1e-4": {
+   "copied source": 0.0,
+   "wrong language": 0.0,
+   "repetition loop": 0.2,
+   "too short": 5.2,
+   "too long": 3.2,
+   "number mismatch": 2.5
+  },
+  "E1lr_nllb3.3_lr2e-4": {
+   "copied source": 0.0,
+   "wrong language": 0.0,
+   "repetition loop": 0.0,
+   "too short": 4.5,
+   "too long": 3.4,
+   "number mismatch": 6.3
+  },
+  "E1lr_nllb600_lr1e-4": {
+   "copied source": 0.0,
+   "wrong language": 0.0,
+   "repetition loop": 1.3,
+   "too short": 4.7,
+   "too long": 2.7,
+   "number mismatch": 3.6
+  },
+  "E1lr_nllb600_lr2e-4": {
+   "copied source": 0.0,
+   "wrong language": 0.0,
+   "repetition loop": 1.4,
+   "too short": 4.7,
+   "too long": 3.8,
+   "number mismatch": 5.8
+  },
+  "E1lr_nllb600_lr5e-5": {
+   "copied source": 0.0,
+   "wrong language": 0.0,
+   "repetition loop": 2.2,
+   "too short": 4.2,
+   "too long": 3.4,
+   "number mismatch": 3.4
+  },
+  "E1sweep_scratch_L3_V16000": {
+   "copied source": 0.0,
+   "wrong language": 0.0,
+   "repetition loop": 3.2,
+   "too short": 7.2,
+   "too long": 13.2,
+   "number mismatch": 13.4
+  },
+  "E1sweep_scratch_L3_V4000": {
+   "copied source": 0.0,
+   "wrong language": 0.0,
+   "repetition loop": 2.7,
+   "too short": 10.6,
+   "too long": 5.8,
+   "number mismatch": 12.8
+  },
+  "E1sweep_scratch_L3_V8000": {
+   "copied source": 0.0,
+   "wrong language": 0.0,
+   "repetition loop": 4.3,
+   "too short": 9.4,
+   "too long": 7.0,
+   "number mismatch": 13.2
+  },
+  "E1sweep_scratch_L6_V16000": {
+   "copied source": 0.0,
+   "wrong language": 0.0,
+   "repetition loop": 3.6,
+   "too short": 5.8,
+   "too long": 13.9,
+   "number mismatch": 13.5
+  },
+  "E1sweep_scratch_L6_V4000": {
+   "copied source": 0.0,
+   "wrong language": 0.0,
+   "repetition loop": 4.2,
+   "too short": 6.3,
+   "too long": 7.8,
+   "number mismatch": 13.0
+  },
+  "E1sweep_scratch_L6_V8000": {
+   "copied source": 0.0,
+   "wrong language": 0.0,
+   "repetition loop": 2.9,
+   "too short": 7.8,
+   "too long": 6.7,
+   "number mismatch": 12.8
+  },
+  "E1zero_nllb1.3_as-oromo": {
+   "copied source": 0.0,
+   "wrong language": 1.4,
+   "repetition loop": 3.1,
+   "too short": 7.0,
+   "too long": 3.6,
+   "number mismatch": 1.6
+  },
+  "E1zero_nllb3.3_as-oromo": {
+   "copied source": 0.0,
+   "wrong language": 0.2,
+   "repetition loop": 3.1,
+   "too short": 5.1,
+   "too long": 5.1,
+   "number mismatch": 1.6
+  },
+  "E1zero_nllb600_as-oromo": {
+   "copied source": 0.2,
+   "wrong language": 0.7,
+   "repetition loop": 4.0,
+   "too short": 7.2,
+   "too long": 3.1,
+   "number mismatch": 1.6
+  },
+  "E2_nllb600_new-gaz+som": {
+   "copied source": 0.0,
+   "wrong language": 0.0,
+   "repetition loop": 1.8,
+   "too short": 4.9,
+   "too long": 2.7,
+   "number mismatch": 5.6
+  },
+  "E2_nllb600_new-random": {
+   "copied source": 0.0,
+   "wrong language": 0.0,
+   "repetition loop": 3.1,
+   "too short": 4.9,
+   "too long": 3.1,
+   "number mismatch": 5.8
+  },
+  "E2_nllb600_new-som": {
+   "copied source": 0.0,
+   "wrong language": 0.0,
+   "repetition loop": 2.2,
+   "too short": 5.2,
+   "too long": 3.2,
+   "number mismatch": 4.2
+  },
+  "E2_nllb600_reuse-gaz": {
+   "copied source": 0.0,
+   "wrong language": 0.0,
+   "repetition loop": 1.1,
+   "too short": 4.7,
+   "too long": 2.7,
+   "number mismatch": 4.5
+  },
+  "E2low_nllb600_new-gaz": {
+   "copied source": 0.0,
+   "wrong language": 0.0,
+   "repetition loop": 5.2,
+   "too short": 5.4,
+   "too long": 9.2,
+   "number mismatch": 6.9
+  },
+  "E2low_nllb600_new-gaz+som": {
+   "copied source": 0.0,
+   "wrong language": 0.0,
+   "repetition loop": 3.6,
+   "too short": 6.5,
+   "too long": 7.9,
+   "number mismatch": 8.1
+  },
+  "E2low_nllb600_new-random": {
+   "copied source": 0.0,
+   "wrong language": 0.0,
+   "repetition loop": 4.2,
+   "too short": 6.0,
+   "too long": 12.1,
+   "number mismatch": 7.8
+  },
+  "E2low_nllb600_new-som": {
+   "copied source": 0.0,
+   "wrong language": 0.0,
+   "repetition loop": 3.2,
+   "too short": 7.0,
+   "too long": 10.5,
+   "number mismatch": 8.3
+  },
+  "E2low_nllb600_reuse-gaz": {
+   "copied source": 0.0,
+   "wrong language": 0.0,
+   "repetition loop": 3.8,
+   "too short": 6.1,
+   "too long": 6.9,
+   "number mismatch": 8.1
+  },
+  "E3_nllb600_1000": {
+   "copied source": 0.0,
+   "wrong language": 0.0,
+   "repetition loop": 2.7,
+   "too short": 8.8,
+   "too long": 6.3,
+   "number mismatch": 8.7
+  },
+  "E3_nllb600_10000": {
+   "copied source": 0.0,
+   "wrong language": 0.2,
+   "repetition loop": 2.2,
+   "too short": 4.5,
+   "too long": 3.6,
+   "number mismatch": 4.5
+  },
+  "E3_nllb600_5000": {
+   "copied source": 0.0,
+   "wrong language": 0.0,
+   "repetition loop": 4.5,
+   "too short": 6.0,
+   "too long": 8.1,
+   "number mismatch": 8.3
+  },
+  "E3_scratch_1000": {
+   "copied source": 0.0,
+   "wrong language": 0.0,
+   "repetition loop": 0.0,
+   "too short": 6.0,
+   "too long": 26.0,
+   "number mismatch": 13.0
+  },
+  "E3_scratch_10000": {
+   "copied source": 0.0,
+   "wrong language": 0.0,
+   "repetition loop": 0.7,
+   "too short": 10.1,
+   "too long": 10.5,
+   "number mismatch": 13.4
+  },
+  "E3_scratch_2500": {
+   "copied source": 0.0,
+   "wrong language": 0.0,
+   "repetition loop": 0.7,
+   "too short": 4.5,
+   "too long": 29.1,
+   "number mismatch": 13.2
+  },
+  "E3_scratch_5000": {
+   "copied source": 0.0,
+   "wrong language": 0.0,
+   "repetition loop": 0.0,
+   "too short": 7.0,
+   "too long": 16.1,
+   "number mismatch": 14.4
+  },
+  "E4_nllb600_bible": {
+   "copied source": 0.0,
+   "wrong language": 0.0,
+   "repetition loop": 10.1,
+   "too short": 2.0,
+   "too long": 24.4,
+   "number mismatch": 12.8
+  },
+  "E4_nllb600_bible+dict": {
+   "copied source": 0.0,
+   "wrong language": 0.0,
+   "repetition loop": 8.5,
+   "too short": 6.0,
+   "too long": 12.5,
+   "number mismatch": 12.1
+  },
+  "E4_nllb600_bible+modern": {
+   "copied source": 0.0,
+   "wrong language": 0.0,
+   "repetition loop": 1.8,
+   "too short": 2.7,
+   "too long": 3.4,
+   "number mismatch": 4.7
+  },
+  "E5_nllb600_kjv+web": {
+   "copied source": 0.0,
+   "wrong language": 0.0,
+   "repetition loop": 2.0,
+   "too short": 4.2,
+   "too long": 4.0,
+   "number mismatch": 6.7
+  },
+  "E5_nllb600_web": {
+   "copied source": 0.0,
+   "wrong language": 0.0,
+   "repetition loop": 1.4,
+   "too short": 4.7,
+   "too long": 2.5,
+   "number mismatch": 5.4
+  },
+  "E6_nllb600_stage2": {
+   "copied source": 0.0,
+   "wrong language": 0.0,
+   "repetition loop": 1.8,
+   "too short": 4.2,
+   "too long": 3.1,
+   "number mismatch": 4.7
+  },
+  "E6_nllb600_tags": {
+   "copied source": 0.0,
+   "wrong language": 0.0,
+   "repetition loop": 1.1,
+   "too short": 4.2,
+   "too long": 1.3,
+   "number mismatch": 4.5
+  },
+  "E7_qwen3-32b_fs5": {
+   "copied source": 2.0,
+   "wrong language": 0.2,
+   "repetition loop": 0.9,
+   "too short": 4.5,
+   "too long": 8.1,
+   "number mismatch": 6.7
+  },
+  "E7_qwen3-32b_fs50": {
+   "copied source": 2.2,
+   "wrong language": 0.2,
+   "repetition loop": 0.4,
+   "too short": 7.4,
+   "too long": 12.8,
+   "number mismatch": 5.4
+  },
+  "E7_qwen3-32b_zs": {
+   "copied source": 2.7,
+   "wrong language": 0.5,
+   "repetition loop": 1.1,
+   "too short": 4.2,
+   "too long": 5.2,
+   "number mismatch": 4.9
+  },
+  "E8_nllb600_waxal-bt": {
+   "copied source": 0.0,
+   "wrong language": 0.2,
+   "repetition loop": 4.7,
+   "too short": 4.0,
+   "too long": 6.5,
+   "number mismatch": 8.1
+  },
+  "E9_nllb600_english-bt": {
+   "copied source": 0.0,
+   "wrong language": 0.0,
+   "repetition loop": 2.2,
+   "too short": 4.5,
+   "too long": 4.5,
+   "number mismatch": 3.6
+  }
+ },
+ "test_modern.eng2sid": {
+  "E10_nllb600_oromo50k": {
+   "copied source": 0.7,
+   "wrong language": 1.4,
+   "repetition loop": 3.6,
+   "too short": 2.0,
+   "too long": 2.3,
+   "number mismatch": 6.0
+  },
+  "E1_nllb1.3": {
+   "copied source": 0.0,
+   "wrong language": 0.0,
+   "repetition loop": 3.2,
+   "too short": 1.1,
+   "too long": 0.7,
+   "number mismatch": 6.0
+  },
+  "E1_nllb3.3": {
+   "copied source": 0.0,
+   "wrong language": 0.0,
+   "repetition loop": 0.2,
+   "too short": 2.9,
+   "too long": 0.5,
+   "number mismatch": 4.2
+  },
+  "E1_nllb600": {
+   "copied source": 0.0,
+   "wrong language": 0.4,
+   "repetition loop": 3.1,
+   "too short": 2.0,
+   "too long": 2.3,
+   "number mismatch": 6.7
+  },
+  "E1_scratch": {
+   "copied source": 0.0,
+   "wrong language": 0.5,
+   "repetition loop": 1.6,
+   "too short": 7.2,
+   "too long": 2.2,
+   "number mismatch": 15.3
+  },
+  "E1lr_nllb1.3_lr1e-4": {
+   "copied source": 0.0,
+   "wrong language": 0.2,
+   "repetition loop": 2.5,
+   "too short": 0.9,
+   "too long": 0.7,
+   "number mismatch": 4.3
+  },
+  "E1lr_nllb1.3_lr2e-4": {
+   "copied source": 0.0,
+   "wrong language": 0.0,
+   "repetition loop": 2.9,
+   "too short": 1.6,
+   "too long": 2.5,
+   "number mismatch": 6.5
+  },
+  "E1lr_nllb3.3_lr1e-4": {
+   "copied source": 0.0,
+   "wrong language": 0.0,
+   "repetition loop": 0.9,
+   "too short": 1.4,
+   "too long": 1.4,
+   "number mismatch": 4.5
+  },
+  "E1lr_nllb3.3_lr2e-4": {
+   "copied source": 0.0,
+   "wrong language": 0.2,
+   "repetition loop": 0.9,
+   "too short": 2.7,
+   "too long": 1.3,
+   "number mismatch": 7.4
+  },
+  "E1lr_nllb600_lr1e-4": {
+   "copied source": 0.0,
+   "wrong language": 0.4,
+   "repetition loop": 4.7,
+   "too short": 1.6,
+   "too long": 2.5,
+   "number mismatch": 6.0
+  },
+  "E1lr_nllb600_lr2e-4": {
+   "copied source": 0.0,
+   "wrong language": 0.0,
+   "repetition loop": 4.0,
+   "too short": 1.8,
+   "too long": 2.3,
+   "number mismatch": 6.7
+  },
+  "E1lr_nllb600_lr5e-5": {
+   "copied source": 0.0,
+   "wrong language": 0.7,
+   "repetition loop": 4.9,
+   "too short": 1.8,
+   "too long": 2.5,
+   "number mismatch": 5.4
+  },
+  "E1sweep_scratch_L3_V16000": {
+   "copied source": 0.0,
+   "wrong language": 0.4,
+   "repetition loop": 1.6,
+   "too short": 9.6,
+   "too long": 3.4,
+   "number mismatch": 15.9
+  },
+  "E1sweep_scratch_L3_V4000": {
+   "copied source": 0.0,
+   "wrong language": 0.2,
+   "repetition loop": 1.4,
+   "too short": 12.6,
+   "too long": 1.6,
+   "number mismatch": 15.3
+  },
+  "E1sweep_scratch_L3_V8000": {
+   "copied source": 0.0,
+   "wrong language": 0.5,
+   "repetition loop": 4.0,
+   "too short": 12.1,
+   "too long": 2.9,
+   "number mismatch": 15.0
+  },
+  "E1sweep_scratch_L6_V16000": {
+   "copied source": 0.0,
+   "wrong language": 0.2,
+   "repetition loop": 0.4,
+   "too short": 8.1,
+   "too long": 2.7,
+   "number mismatch": 15.9
+  },
+  "E1sweep_scratch_L6_V4000": {
+   "copied source": 0.0,
+   "wrong language": 0.4,
+   "repetition loop": 0.4,
+   "too short": 10.1,
+   "too long": 2.9,
+   "number mismatch": 15.3
+  },
+  "E1sweep_scratch_L6_V8000": {
+   "copied source": 0.0,
+   "wrong language": 0.5,
+   "repetition loop": 1.6,
+   "too short": 7.2,
+   "too long": 2.2,
+   "number mismatch": 15.3
+  },
+  "E1zero_nllb1.3_as-oromo": {
+   "copied source": 0.4,
+   "wrong language": 12.1,
+   "repetition loop": 0.2,
+   "too short": 0.7,
+   "too long": 6.0,
+   "number mismatch": 2.0
+  },
+  "E1zero_nllb3.3_as-oromo": {
+   "copied source": 0.4,
+   "wrong language": 13.4,
+   "repetition loop": 0.2,
+   "too short": 0.5,
+   "too long": 6.3,
+   "number mismatch": 1.4
+  },
+  "E1zero_nllb600_as-oromo": {
+   "copied source": 0.4,
+   "wrong language": 13.2,
+   "repetition loop": 0.7,
+   "too short": 0.7,
+   "too long": 6.1,
+   "number mismatch": 1.4
+  },
+  "E2_nllb600_new-gaz+som": {
+   "copied source": 0.0,
+   "wrong language": 0.0,
+   "repetition loop": 3.2,
+   "too short": 1.8,
+   "too long": 1.8,
+   "number mismatch": 5.1
+  },
+  "E2_nllb600_new-random": {
+   "copied source": 0.0,
+   "wrong language": 0.0,
+   "repetition loop": 3.8,
+   "too short": 2.5,
+   "too long": 1.8,
+   "number mismatch": 6.3
+  },
+  "E2_nllb600_new-som": {
+   "copied source": 0.0,
+   "wrong language": 0.2,
+   "repetition loop": 3.2,
+   "too short": 2.7,
+   "too long": 2.3,
+   "number mismatch": 5.4
+  },
+  "E2_nllb600_reuse-gaz": {
+   "copied source": 0.0,
+   "wrong language": 0.2,
+   "repetition loop": 2.3,
+   "too short": 2.5,
+   "too long": 2.3,
+   "number mismatch": 5.4
+  },
+  "E2low_nllb600_new-gaz": {
+   "copied source": 0.0,
+   "wrong language": 0.2,
+   "repetition loop": 2.0,
+   "too short": 11.6,
+   "too long": 0.2,
+   "number mismatch": 7.6
+  },
+  "E2low_nllb600_new-gaz+som": {
+   "copied source": 0.0,
+   "wrong language": 0.5,
+   "repetition loop": 1.6,
+   "too short": 9.0,
+   "too long": 1.3,
+   "number mismatch": 7.4
+  },
+  "E2low_nllb600_new-random": {
+   "copied source": 0.0,
+   "wrong language": 2.2,
+   "repetition loop": 4.0,
+   "too short": 8.8,
+   "too long": 0.9,
+   "number mismatch": 6.3
+  },
+  "E2low_nllb600_new-som": {
+   "copied source": 0.0,
+   "wrong language": 0.2,
+   "repetition loop": 3.2,
+   "too short": 11.4,
+   "too long": 1.1,
+   "number mismatch": 8.3
+  },
+  "E2low_nllb600_reuse-gaz": {
+   "copied source": 0.0,
+   "wrong language": 0.4,
+   "repetition loop": 3.4,
+   "too short": 8.7,
+   "too long": 1.1,
+   "number mismatch": 7.8
+  },
+  "E3_nllb600_1000": {
+   "copied source": 0.0,
+   "wrong language": 1.8,
+   "repetition loop": 3.6,
+   "too short": 8.3,
+   "too long": 0.5,
+   "number mismatch": 7.6
+  },
+  "E3_nllb600_10000": {
+   "copied source": 0.0,
+   "wrong language": 0.5,
+   "repetition loop": 4.0,
+   "too short": 2.0,
+   "too long": 3.2,
+   "number mismatch": 8.3
+  },
+  "E3_nllb600_5000": {
+   "copied source": 0.0,
+   "wrong language": 0.2,
+   "repetition loop": 3.2,
+   "too short": 5.1,
+   "too long": 2.2,
+   "number mismatch": 7.2
+  },
+  "E3_scratch_1000": {
+   "copied source": 0.0,
+   "wrong language": 3.1,
+   "repetition loop": 0.0,
+   "too short": 9.9,
+   "too long": 12.8,
+   "number mismatch": 18.2
+  },
+  "E3_scratch_10000": {
+   "copied source": 0.0,
+   "wrong language": 1.3,
+   "repetition loop": 0.0,
+   "too short": 13.0,
+   "too long": 2.5,
+   "number mismatch": 15.0
+  },
+  "E3_scratch_2500": {
+   "copied source": 0.0,
+   "wrong language": 0.4,
+   "repetition loop": 0.2,
+   "too short": 13.4,
+   "too long": 4.9,
+   "number mismatch": 16.1
+  },
+  "E3_scratch_5000": {
+   "copied source": 0.0,
+   "wrong language": 1.8,
+   "repetition loop": 0.0,
+   "too short": 16.2,
+   "too long": 3.1,
+   "number mismatch": 15.2
+  },
+  "E4_nllb600_bible": {
+   "copied source": 0.0,
+   "wrong language": 0.2,
+   "repetition loop": 4.7,
+   "too short": 1.3,
+   "too long": 6.7,
+   "number mismatch": 11.4
+  },
+  "E4_nllb600_bible+dict": {
+   "copied source": 0.0,
+   "wrong language": 0.0,
+   "repetition loop": 2.7,
+   "too short": 4.3,
+   "too long": 1.4,
+   "number mismatch": 10.3
+  },
+  "E4_nllb600_bible+modern": {
+   "copied source": 0.0,
+   "wrong language": 0.2,
+   "repetition loop": 3.4,
+   "too short": 1.8,
+   "too long": 3.6,
+   "number mismatch": 5.2
+  },
+  "E5_nllb600_kjv+web": {
+   "copied source": 0.0,
+   "wrong language": 0.2,
+   "repetition loop": 5.2,
+   "too short": 2.9,
+   "too long": 2.5,
+   "number mismatch": 7.9
+  },
+  "E5_nllb600_web": {
+   "copied source": 0.0,
+   "wrong language": 0.2,
+   "repetition loop": 3.8,
+   "too short": 1.8,
+   "too long": 2.3,
+   "number mismatch": 6.1
+  },
+  "E6_nllb600_stage2": {
+   "copied source": 0.0,
+   "wrong language": 0.2,
+   "repetition loop": 4.0,
+   "too short": 2.0,
+   "too long": 2.3,
+   "number mismatch": 5.2
+  },
+  "E6_nllb600_tags": {
+   "copied source": 0.0,
+   "wrong language": 0.0,
+   "repetition loop": 4.7,
+   "too short": 1.1,
+   "too long": 4.2,
+   "number mismatch": 4.7
+  },
+  "E7_qwen3-32b_fs5": {
+   "copied source": 0.0,
+   "wrong language": 2.7,
+   "repetition loop": 9.6,
+   "too short": 3.2,
+   "too long": 11.2,
+   "number mismatch": 4.7
+  },
+  "E7_qwen3-32b_fs50": {
+   "copied source": 0.4,
+   "wrong language": 1.3,
+   "repetition loop": 4.3,
+   "too short": 4.0,
+   "too long": 6.1,
+   "number mismatch": 5.4
+  },
+  "E7_qwen3-32b_zs": {
+   "copied source": 0.0,
+   "wrong language": 20.8,
+   "repetition loop": 11.6,
+   "too short": 0.7,
+   "too long": 16.8,
+   "number mismatch": 2.9
+  },
+  "E8_nllb600_waxal-bt": {
+   "copied source": 0.0,
+   "wrong language": 0.0,
+   "repetition loop": 8.3,
+   "too short": 1.8,
+   "too long": 4.7,
+   "number mismatch": 9.2
+  },
+  "E9_nllb600_english-bt": {
+   "copied source": 0.0,
+   "wrong language": 0.2,
+   "repetition loop": 6.3,
+   "too short": 2.0,
+   "too long": 2.9,
+   "number mismatch": 5.1
+  }
+ },
+ "test_bible.sid2eng": {
+  "E10_nllb600_oromo50k": {
+   "copied source": 0.0,
+   "wrong language": 0.0,
+   "repetition loop": 0.9,
+   "too short": 0.3,
+   "too long": 0.4,
+   "number mismatch": 0.8
+  },
+  "E1_nllb1.3": {
+   "copied source": 0.0,
+   "wrong language": 0.0,
+   "repetition loop": 0.2,
+   "too short": 0.1,
+   "too long": 0.1,
+   "number mismatch": 0.8
+  },
+  "E1_nllb3.3": {
+   "copied source": 0.0,
+   "wrong language": 0.0,
+   "repetition loop": 0.1,
+   "too short": 0.4,
+   "too long": 0.0,
+   "number mismatch": 0.8
+  },
+  "E1_nllb600": {
+   "copied source": 0.0,
+   "wrong language": 0.0,
+   "repetition loop": 0.6,
+   "too short": 0.4,
+   "too long": 0.4,
+   "number mismatch": 0.8
+  },
+  "E1_scratch": {
+   "copied source": 0.0,
+   "wrong language": 0.0,
+   "repetition loop": 3.2,
+   "too short": 0.3,
+   "too long": 1.1,
+   "number mismatch": 0.8
+  },
+  "E1lr_nllb1.3_lr1e-4": {
+   "copied source": 0.0,
+   "wrong language": 0.0,
+   "repetition loop": 0.4,
+   "too short": 0.1,
+   "too long": 0.1,
+   "number mismatch": 0.8
+  },
+  "E1lr_nllb1.3_lr2e-4": {
+   "copied source": 0.0,
+   "wrong language": 0.0,
+   "repetition loop": 0.3,
+   "too short": 0.3,
+   "too long": 0.1,
+   "number mismatch": 0.8
+  },
+  "E1lr_nllb3.3_lr1e-4": {
+   "copied source": 0.0,
+   "wrong language": 0.0,
+   "repetition loop": 0.1,
+   "too short": 0.3,
+   "too long": 0.0,
+   "number mismatch": 0.8
+  },
+  "E1lr_nllb3.3_lr2e-4": {
+   "copied source": 0.0,
+   "wrong language": 0.0,
+   "repetition loop": 0.3,
+   "too short": 0.4,
+   "too long": 0.4,
+   "number mismatch": 0.8
+  },
+  "E1lr_nllb600_lr1e-4": {
+   "copied source": 0.0,
+   "wrong language": 0.0,
+   "repetition loop": 0.6,
+   "too short": 0.4,
+   "too long": 0.1,
+   "number mismatch": 0.8
+  },
+  "E1lr_nllb600_lr2e-4": {
+   "copied source": 0.0,
+   "wrong language": 0.0,
+   "repetition loop": 0.8,
+   "too short": 0.4,
+   "too long": 0.2,
+   "number mismatch": 0.8
+  },
+  "E1lr_nllb600_lr5e-5": {
+   "copied source": 0.0,
+   "wrong language": 0.0,
+   "repetition loop": 1.5,
+   "too short": 0.4,
+   "too long": 0.3,
+   "number mismatch": 0.8
+  },
+  "E1sweep_scratch_L3_V16000": {
+   "copied source": 0.0,
+   "wrong language": 0.0,
+   "repetition loop": 4.2,
+   "too short": 0.6,
+   "too long": 1.1,
+   "number mismatch": 0.8
+  },
+  "E1sweep_scratch_L3_V4000": {
+   "copied source": 0.0,
+   "wrong language": 0.0,
+   "repetition loop": 4.7,
+   "too short": 0.8,
+   "too long": 0.6,
+   "number mismatch": 0.8
+  },
+  "E1sweep_scratch_L3_V8000": {
+   "copied source": 0.0,
+   "wrong language": 0.0,
+   "repetition loop": 3.2,
+   "too short": 0.8,
+   "too long": 0.8,
+   "number mismatch": 0.8
+  },
+  "E1sweep_scratch_L6_V16000": {
+   "copied source": 0.0,
+   "wrong language": 0.0,
+   "repetition loop": 1.6,
+   "too short": 0.5,
+   "too long": 1.6,
+   "number mismatch": 0.8
+  },
+  "E1sweep_scratch_L6_V4000": {
+   "copied source": 0.0,
+   "wrong language": 0.0,
+   "repetition loop": 4.1,
+   "too short": 0.7,
+   "too long": 1.1,
+   "number mismatch": 0.8
+  },
+  "E1sweep_scratch_L6_V8000": {
+   "copied source": 0.0,
+   "wrong language": 0.0,
+   "repetition loop": 3.2,
+   "too short": 0.3,
+   "too long": 1.1,
+   "number mismatch": 0.8
+  },
+  "E1zero_nllb1.3_as-oromo": {
+   "copied source": 0.0,
+   "wrong language": 0.4,
+   "repetition loop": 23.1,
+   "too short": 9.7,
+   "too long": 1.3,
+   "number mismatch": 0.2
+  },
+  "E1zero_nllb3.3_as-oromo": {
+   "copied source": 0.0,
+   "wrong language": 0.3,
+   "repetition loop": 18.0,
+   "too short": 3.5,
+   "too long": 2.4,
+   "number mismatch": 0.1
+  },
+  "E1zero_nllb600_as-oromo": {
+   "copied source": 0.0,
+   "wrong language": 0.4,
+   "repetition loop": 24.5,
+   "too short": 10.1,
+   "too long": 2.3,
+   "number mismatch": 0.3
+  },
+  "E2_nllb600_new-gaz+som": {
+   "copied source": 0.0,
+   "wrong language": 0.0,
+   "repetition loop": 1.1,
+   "too short": 0.3,
+   "too long": 0.3,
+   "number mismatch": 0.8
+  },
+  "E2_nllb600_new-random": {
+   "copied source": 0.0,
+   "wrong language": 0.0,
+   "repetition loop": 0.9,
+   "too short": 0.4,
+   "too long": 0.4,
+   "number mismatch": 0.8
+  },
+  "E2_nllb600_new-som": {
+   "copied source": 0.0,
+   "wrong language": 0.0,
+   "repetition loop": 0.9,
+   "too short": 0.4,
+   "too long": 0.1,
+   "number mismatch": 0.8
+  },
+  "E2_nllb600_reuse-gaz": {
+   "copied source": 0.0,
+   "wrong language": 0.0,
+   "repetition loop": 0.9,
+   "too short": 0.3,
+   "too long": 0.1,
+   "number mismatch": 0.8
+  },
+  "E2low_nllb600_new-gaz": {
+   "copied source": 0.0,
+   "wrong language": 0.0,
+   "repetition loop": 3.2,
+   "too short": 0.6,
+   "too long": 0.8,
+   "number mismatch": 0.8
+  },
+  "E2low_nllb600_new-gaz+som": {
+   "copied source": 0.0,
+   "wrong language": 0.0,
+   "repetition loop": 3.1,
+   "too short": 0.5,
+   "too long": 1.1,
+   "number mismatch": 0.8
+  },
+  "E2low_nllb600_new-random": {
+   "copied source": 0.0,
+   "wrong language": 0.0,
+   "repetition loop": 2.3,
+   "too short": 0.4,
+   "too long": 0.9,
+   "number mismatch": 0.8
+  },
+  "E2low_nllb600_new-som": {
+   "copied source": 0.0,
+   "wrong language": 0.0,
+   "repetition loop": 2.0,
+   "too short": 0.4,
+   "too long": 0.9,
+   "number mismatch": 0.8
+  },
+  "E2low_nllb600_reuse-gaz": {
+   "copied source": 0.0,
+   "wrong language": 0.0,
+   "repetition loop": 3.5,
+   "too short": 0.3,
+   "too long": 0.4,
+   "number mismatch": 0.8
+  },
+  "E3_nllb600_1000": {
+   "copied source": 0.0,
+   "wrong language": 0.0,
+   "repetition loop": 4.1,
+   "too short": 0.5,
+   "too long": 1.2,
+   "number mismatch": 0.8
+  },
+  "E3_nllb600_10000": {
+   "copied source": 0.0,
+   "wrong language": 0.0,
+   "repetition loop": 1.6,
+   "too short": 0.4,
+   "too long": 0.6,
+   "number mismatch": 0.8
+  },
+  "E3_nllb600_5000": {
+   "copied source": 0.0,
+   "wrong language": 0.0,
+   "repetition loop": 1.8,
+   "too short": 0.4,
+   "too long": 0.4,
+   "number mismatch": 0.8
+  },
+  "E3_scratch_1000": {
+   "copied source": 0.0,
+   "wrong language": 0.0,
+   "repetition loop": 0.0,
+   "too short": 1.3,
+   "too long": 1.9,
+   "number mismatch": 0.8
+  },
+  "E3_scratch_10000": {
+   "copied source": 0.0,
+   "wrong language": 0.0,
+   "repetition loop": 1.2,
+   "too short": 0.5,
+   "too long": 1.2,
+   "number mismatch": 0.8
+  },
+  "E3_scratch_2500": {
+   "copied source": 0.0,
+   "wrong language": 0.0,
+   "repetition loop": 0.4,
+   "too short": 0.2,
+   "too long": 2.1,
+   "number mismatch": 0.8
+  },
+  "E3_scratch_5000": {
+   "copied source": 0.0,
+   "wrong language": 0.0,
+   "repetition loop": 0.4,
+   "too short": 0.6,
+   "too long": 1.1,
+   "number mismatch": 0.8
+  },
+  "E4_nllb600_bible": {
+   "copied source": 0.0,
+   "wrong language": 0.0,
+   "repetition loop": 0.9,
+   "too short": 0.3,
+   "too long": 0.3,
+   "number mismatch": 0.8
+  },
+  "E4_nllb600_bible+dict": {
+   "copied source": 0.0,
+   "wrong language": 0.0,
+   "repetition loop": 0.8,
+   "too short": 0.5,
+   "too long": 0.1,
+   "number mismatch": 0.8
+  },
+  "E4_nllb600_bible+modern": {
+   "copied source": 0.0,
+   "wrong language": 0.0,
+   "repetition loop": 0.7,
+   "too short": 0.4,
+   "too long": 0.1,
+   "number mismatch": 0.8
+  },
+  "E5_nllb600_kjv+web": {
+   "copied source": 0.0,
+   "wrong language": 0.0,
+   "repetition loop": 0.9,
+   "too short": 0.4,
+   "too long": 0.2,
+   "number mismatch": 0.8
+  },
+  "E5_nllb600_web": {
+   "copied source": 0.0,
+   "wrong language": 0.0,
+   "repetition loop": 0.8,
+   "too short": 0.8,
+   "too long": 0.2,
+   "number mismatch": 0.8
+  },
+  "E6_nllb600_stage2": {
+   "copied source": 0.0,
+   "wrong language": 0.0,
+   "repetition loop": 0.5,
+   "too short": 0.6,
+   "too long": 0.2,
+   "number mismatch": 0.8
+  },
+  "E6_nllb600_tags": {
+   "copied source": 0.0,
+   "wrong language": 0.0,
+   "repetition loop": 0.8,
+   "too short": 0.3,
+   "too long": 0.1,
+   "number mismatch": 0.8
+  },
+  "E7_qwen3-32b_fs5": {
+   "copied source": 0.0,
+   "wrong language": 0.0,
+   "repetition loop": 1.1,
+   "too short": 2.2,
+   "too long": 3.5,
+   "number mismatch": 0.8
+  },
+  "E7_qwen3-32b_fs50": {
+   "copied source": 0.0,
+   "wrong language": 0.0,
+   "repetition loop": 0.6,
+   "too short": 8.5,
+   "too long": 10.1,
+   "number mismatch": 0.8
+  },
+  "E7_qwen3-32b_zs": {
+   "copied source": 0.3,
+   "wrong language": 0.3,
+   "repetition loop": 3.0,
+   "too short": 1.1,
+   "too long": 1.1,
+   "number mismatch": 1.2
+  },
+  "E8_nllb600_waxal-bt": {
+   "copied source": 0.0,
+   "wrong language": 0.0,
+   "repetition loop": 1.5,
+   "too short": 0.2,
+   "too long": 0.6,
+   "number mismatch": 0.8
+  },
+  "E9_nllb600_english-bt": {
+   "copied source": 0.0,
+   "wrong language": 0.0,
+   "repetition loop": 1.2,
+   "too short": 0.4,
+   "too long": 0.1,
+   "number mismatch": 0.8
+  }
+ },
+ "test_bible.eng2sid": {
+  "E10_nllb600_oromo50k": {
+   "copied source": 0.0,
+   "wrong language": 0.0,
+   "repetition loop": 0.6,
+   "too short": 0.3,
+   "too long": 0.1,
+   "number mismatch": 0.8
+  },
+  "E1_nllb1.3": {
+   "copied source": 0.0,
+   "wrong language": 0.0,
+   "repetition loop": 0.1,
+   "too short": 0.2,
+   "too long": 0.1,
+   "number mismatch": 0.6
+  },
+  "E1_nllb3.3": {
+   "copied source": 0.0,
+   "wrong language": 0.0,
+   "repetition loop": 0.0,
+   "too short": 0.1,
+   "too long": 0.1,
+   "number mismatch": 0.9
+  },
+  "E1_nllb600": {
+   "copied source": 0.0,
+   "wrong language": 0.0,
+   "repetition loop": 0.5,
+   "too short": 0.2,
+   "too long": 0.0,
+   "number mismatch": 0.4
+  },
+  "E1_scratch": {
+   "copied source": 0.0,
+   "wrong language": 0.0,
+   "repetition loop": 0.1,
+   "too short": 2.1,
+   "too long": 0.2,
+   "number mismatch": 1.1
+  },
+  "E1lr_nllb1.3_lr1e-4": {
+   "copied source": 0.0,
+   "wrong language": 0.0,
+   "repetition loop": 0.2,
+   "too short": 0.2,
+   "too long": 0.1,
+   "number mismatch": 0.6
+  },
+  "E1lr_nllb1.3_lr2e-4": {
+   "copied source": 0.0,
+   "wrong language": 0.0,
+   "repetition loop": 0.1,
+   "too short": 0.3,
+   "too long": 0.2,
+   "number mismatch": 0.8
+  },
+  "E1lr_nllb3.3_lr1e-4": {
+   "copied source": 0.0,
+   "wrong language": 0.0,
+   "repetition loop": 0.0,
+   "too short": 0.1,
+   "too long": 0.0,
+   "number mismatch": 0.8
+  },
+  "E1lr_nllb3.3_lr2e-4": {
+   "copied source": 0.0,
+   "wrong language": 0.0,
+   "repetition loop": 0.0,
+   "too short": 0.4,
+   "too long": 0.1,
+   "number mismatch": 1.0
+  },
+  "E1lr_nllb600_lr1e-4": {
+   "copied source": 0.0,
+   "wrong language": 0.0,
+   "repetition loop": 0.3,
+   "too short": 0.2,
+   "too long": 0.1,
+   "number mismatch": 0.8
+  },
+  "E1lr_nllb600_lr2e-4": {
+   "copied source": 0.0,
+   "wrong language": 0.0,
+   "repetition loop": 0.2,
+   "too short": 0.5,
+   "too long": 0.1,
+   "number mismatch": 0.6
+  },
+  "E1lr_nllb600_lr5e-5": {
+   "copied source": 0.0,
+   "wrong language": 0.0,
+   "repetition loop": 1.3,
+   "too short": 0.3,
+   "too long": 0.3,
+   "number mismatch": 0.8
+  },
+  "E1sweep_scratch_L3_V16000": {
+   "copied source": 0.0,
+   "wrong language": 0.1,
+   "repetition loop": 0.3,
+   "too short": 2.0,
+   "too long": 0.1,
+   "number mismatch": 1.6
+  },
+  "E1sweep_scratch_L3_V4000": {
+   "copied source": 0.0,
+   "wrong language": 0.0,
+   "repetition loop": 0.4,
+   "too short": 3.4,
+   "too long": 0.1,
+   "number mismatch": 1.1
+  },
+  "E1sweep_scratch_L3_V8000": {
+   "copied source": 0.0,
+   "wrong language": 0.0,
+   "repetition loop": 0.3,
+   "too short": 2.5,
+   "too long": 0.1,
+   "number mismatch": 1.7
+  },
+  "E1sweep_scratch_L6_V16000": {
+   "copied source": 0.0,
+   "wrong language": 0.0,
+   "repetition loop": 0.0,
+   "too short": 1.2,
+   "too long": 0.3,
+   "number mismatch": 1.3
+  },
+  "E1sweep_scratch_L6_V4000": {
+   "copied source": 0.0,
+   "wrong language": 0.0,
+   "repetition loop": 0.3,
+   "too short": 2.2,
+   "too long": 0.1,
+   "number mismatch": 1.0
+  },
+  "E1sweep_scratch_L6_V8000": {
+   "copied source": 0.0,
+   "wrong language": 0.0,
+   "repetition loop": 0.1,
+   "too short": 2.1,
+   "too long": 0.2,
+   "number mismatch": 1.1
+  },
+  "E1zero_nllb1.3_as-oromo": {
+   "copied source": 0.0,
+   "wrong language": 17.2,
+   "repetition loop": 0.2,
+   "too short": 0.0,
+   "too long": 2.7,
+   "number mismatch": 0.0
+  },
+  "E1zero_nllb3.3_as-oromo": {
+   "copied source": 0.0,
+   "wrong language": 18.3,
+   "repetition loop": 0.3,
+   "too short": 0.0,
+   "too long": 3.6,
+   "number mismatch": 0.0
+  },
+  "E1zero_nllb600_as-oromo": {
+   "copied source": 0.0,
+   "wrong language": 16.8,
+   "repetition loop": 0.9,
+   "too short": 0.1,
+   "too long": 3.5,
+   "number mismatch": 0.0
+  },
+  "E2_nllb600_new-gaz+som": {
+   "copied source": 0.0,
+   "wrong language": 0.0,
+   "repetition loop": 0.4,
+   "too short": 0.4,
+   "too long": 0.1,
+   "number mismatch": 1.0
+  },
+  "E2_nllb600_new-random": {
+   "copied source": 0.0,
+   "wrong language": 0.0,
+   "repetition loop": 0.3,
+   "too short": 0.2,
+   "too long": 0.0,
+   "number mismatch": 0.5
+  },
+  "E2_nllb600_new-som": {
+   "copied source": 0.0,
+   "wrong language": 0.0,
+   "repetition loop": 0.3,
+   "too short": 0.5,
+   "too long": 0.1,
+   "number mismatch": 0.8
+  },
+  "E2_nllb600_reuse-gaz": {
+   "copied source": 0.0,
+   "wrong language": 0.0,
+   "repetition loop": 0.3,
+   "too short": 0.4,
+   "too long": 0.1,
+   "number mismatch": 0.6
+  },
+  "E2low_nllb600_new-gaz": {
+   "copied source": 0.0,
+   "wrong language": 0.0,
+   "repetition loop": 0.8,
+   "too short": 0.3,
+   "too long": 0.2,
+   "number mismatch": 1.0
+  },
+  "E2low_nllb600_new-gaz+som": {
+   "copied source": 0.0,
+   "wrong language": 0.0,
+   "repetition loop": 0.3,
+   "too short": 0.3,
+   "too long": 0.1,
+   "number mismatch": 1.5
+  },
+  "E2low_nllb600_new-random": {
+   "copied source": 0.0,
+   "wrong language": 0.1,
+   "repetition loop": 2.0,
+   "too short": 0.3,
+   "too long": 0.6,
+   "number mismatch": 1.5
+  },
+  "E2low_nllb600_new-som": {
+   "copied source": 0.0,
+   "wrong language": 0.0,
+   "repetition loop": 0.4,
+   "too short": 0.4,
+   "too long": 0.1,
+   "number mismatch": 1.6
+  },
+  "E2low_nllb600_reuse-gaz": {
+   "copied source": 0.0,
+   "wrong language": 0.0,
+   "repetition loop": 1.0,
+   "too short": 0.6,
+   "too long": 0.2,
+   "number mismatch": 0.6
+  },
+  "E3_nllb600_1000": {
+   "copied source": 0.0,
+   "wrong language": 0.1,
+   "repetition loop": 4.0,
+   "too short": 0.4,
+   "too long": 0.5,
+   "number mismatch": 1.7
+  },
+  "E3_nllb600_10000": {
+   "copied source": 0.0,
+   "wrong language": 0.0,
+   "repetition loop": 1.1,
+   "too short": 0.3,
+   "too long": 0.4,
+   "number mismatch": 0.7
+  },
+  "E3_nllb600_5000": {
+   "copied source": 0.0,
+   "wrong language": 0.0,
+   "repetition loop": 0.9,
+   "too short": 0.3,
+   "too long": 0.3,
+   "number mismatch": 1.1
+  },
+  "E3_scratch_1000": {
+   "copied source": 0.0,
+   "wrong language": 0.0,
+   "repetition loop": 0.0,
+   "too short": 2.3,
+   "too long": 2.9,
+   "number mismatch": 5.0
+  },
+  "E3_scratch_10000": {
+   "copied source": 0.0,
+   "wrong language": 0.0,
+   "repetition loop": 0.0,
+   "too short": 2.0,
+   "too long": 0.4,
+   "number mismatch": 0.8
+  },
+  "E3_scratch_2500": {
+   "copied source": 0.0,
+   "wrong language": 0.1,
+   "repetition loop": 0.1,
+   "too short": 1.5,
+   "too long": 0.8,
+   "number mismatch": 1.7
+  },
+  "E3_scratch_5000": {
+   "copied source": 0.0,
+   "wrong language": 0.0,
+   "repetition loop": 0.0,
+   "too short": 2.5,
+   "too long": 0.6,
+   "number mismatch": 1.1
+  },
+  "E4_nllb600_bible": {
+   "copied source": 0.0,
+   "wrong language": 0.0,
+   "repetition loop": 0.3,
+   "too short": 0.3,
+   "too long": 0.1,
+   "number mismatch": 0.6
+  },
+  "E4_nllb600_bible+dict": {
+   "copied source": 0.0,
+   "wrong language": 0.0,
+   "repetition loop": 0.3,
+   "too short": 0.3,
+   "too long": 0.2,
+   "number mismatch": 0.8
+  },
+  "E4_nllb600_bible+modern": {
+   "copied source": 0.0,
+   "wrong language": 0.0,
+   "repetition loop": 0.3,
+   "too short": 0.3,
+   "too long": 0.2,
+   "number mismatch": 0.8
+  },
+  "E5_nllb600_kjv+web": {
+   "copied source": 0.0,
+   "wrong language": 0.0,
+   "repetition loop": 0.2,
+   "too short": 0.5,
+   "too long": 0.0,
+   "number mismatch": 0.8
+  },
+  "E5_nllb600_web": {
+   "copied source": 0.0,
+   "wrong language": 0.0,
+   "repetition loop": 0.4,
+   "too short": 0.5,
+   "too long": 0.2,
+   "number mismatch": 0.7
+  },
+  "E6_nllb600_stage2": {
+   "copied source": 0.0,
+   "wrong language": 0.0,
+   "repetition loop": 0.1,
+   "too short": 0.3,
+   "too long": 0.1,
+   "number mismatch": 0.7
+  },
+  "E6_nllb600_tags": {
+   "copied source": 0.0,
+   "wrong language": 0.0,
+   "repetition loop": 0.2,
+   "too short": 0.3,
+   "too long": 0.1,
+   "number mismatch": 0.7
+  },
+  "E7_qwen3-32b_fs5": {
+   "copied source": 0.0,
+   "wrong language": 0.1,
+   "repetition loop": 18.0,
+   "too short": 1.8,
+   "too long": 15.9,
+   "number mismatch": 1.6
+  },
+  "E7_qwen3-32b_fs50": {
+   "copied source": 0.0,
+   "wrong language": 0.1,
+   "repetition loop": 7.4,
+   "too short": 3.4,
+   "too long": 6.7,
+   "number mismatch": 1.9
+  },
+  "E7_qwen3-32b_zs": {
+   "copied source": 0.1,
+   "wrong language": 24.2,
+   "repetition loop": 44.5,
+   "too short": 0.1,
+   "too long": 43.3,
+   "number mismatch": 0.6
+  },
+  "E8_nllb600_waxal-bt": {
+   "copied source": 0.0,
+   "wrong language": 0.0,
+   "repetition loop": 0.2,
+   "too short": 0.6,
+   "too long": 0.4,
+   "number mismatch": 0.5
+  },
+  "E9_nllb600_english-bt": {
+   "copied source": 0.0,
+   "wrong language": 0.0,
+   "repetition loop": 0.3,
+   "too short": 0.2,
+   "too long": 0.3,
+   "number mismatch": 0.6
+  }
+ }
+}

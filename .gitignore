@@ -1,0 +1,13 @@
+# Data, models, run outputs and generated files are not part of the repository.
+data/
+runs/
+models/
+logs/
+external/
+original_2026-11-08/
+paper/
+human_eval/
+hpg/site.env
+results/*.png
+__pycache__/
+*.pyc

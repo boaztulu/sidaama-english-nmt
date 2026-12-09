@@ -1,0 +1,36 @@
+{
+ "sidaama_train": {
+  "sentences": 25358,
+  "words": 304904,
+  "tokens_per_word": 2.905,
+  "unknown_token_share": 0.0,
+  "words_with_apostrophe": 23925,
+  "tokens_per_apostrophe_word": 4.38
+ },
+ "english_train": {
+  "sentences": 25358,
+  "words": 551805,
+  "tokens_per_word": 1.344,
+  "unknown_token_share": 0.0
+ },
+ "oromo_opus": {
+  "sentences": 50000,
+  "words": 522757,
+  "tokens_per_word": 2.07,
+  "unknown_token_share": 0.00399
+ },
+ "english_opus": {
+  "sentences": 50000,
+  "words": 511155,
+  "tokens_per_word": 1.383,
+  "unknown_token_share": 0.00016
+ },
+ "sidaama_waxal": {
+  "sentences": 44169,
+  "words": 986950,
+  "tokens_per_word": 2.54,
+  "unknown_token_share": 0.0,
+  "words_with_apostrophe": 41504,
+  "tokens_per_apostrophe_word": 4.257
+ }
+}

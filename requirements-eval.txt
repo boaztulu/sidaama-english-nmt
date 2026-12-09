@@ -1,0 +1,6 @@
+# COMET-22 scoring environment (Python 3.11), kept apart because unbabel-comet pins its own versions.
+#   pip install torch==2.11.0 --index-url https://download.pytorch.org/whl/cu128
+torch==2.11.0
+unbabel-comet
+sacrebleu==2.6.0
+sentencepiece==0.2.3

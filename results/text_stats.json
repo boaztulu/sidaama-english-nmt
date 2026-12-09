@@ -1,0 +1,144 @@
+{
+ "pairs": {
+  "bible": 23689,
+  "dictionary": 3580,
+  "modern:news_encyclopaedic": 588,
+  "modern:dialogue": 458,
+  "modern:health": 78
+ },
+ "words_per_sentence": {
+  "bible": {
+   "sidaama": {
+    "n": 23689,
+    "p5": 6.0,
+    "p25": 9.0,
+    "p50": 13.0,
+    "p75": 17.0,
+    "p95": 25.0,
+    "mean": 13.9,
+    "max": 60
+   },
+   "english": {
+    "n": 23689,
+    "p5": 11.0,
+    "p25": 17.0,
+    "p50": 23.0,
+    "p75": 31.0,
+    "p95": 45.0,
+    "mean": 24.97,
+    "max": 80
+   }
+  },
+  "dictionary": {
+   "sidaama": {
+    "n": 3580,
+    "p5": 1.0,
+    "p25": 1.0,
+    "p50": 1.0,
+    "p75": 1.0,
+    "p95": 2.0,
+    "mean": 1.12,
+    "max": 12
+   },
+   "english": {
+    "n": 3580,
+    "p5": 1.0,
+    "p25": 1.0,
+    "p50": 2.0,
+    "p75": 4.0,
+    "p95": 7.0,
+    "mean": 2.73,
+    "max": 19
+   }
+  },
+  "modern:news_encyclopaedic": {
+   "sidaama": {
+    "n": 588,
+    "p5": 1.0,
+    "p25": 5.0,
+    "p50": 9.0,
+    "p75": 15.0,
+    "p95": 23.0,
+    "mean": 10.57,
+    "max": 35
+   },
+   "english": {
+    "n": 588,
+    "p5": 4.35,
+    "p25": 8.0,
+    "p50": 13.0,
+    "p75": 19.0,
+    "p95": 28.65,
+    "mean": 14.19,
+    "max": 53
+   }
+  },
+  "modern:dialogue": {
+   "sidaama": {
+    "n": 458,
+    "p5": 1.0,
+    "p25": 3.0,
+    "p50": 4.0,
+    "p75": 5.0,
+    "p95": 8.0,
+    "mean": 4.08,
+    "max": 17
+   },
+   "english": {
+    "n": 458,
+    "p5": 3.0,
+    "p25": 5.0,
+    "p50": 6.0,
+    "p75": 8.0,
+    "p95": 12.0,
+    "mean": 6.38,
+    "max": 22
+   }
+  },
+  "modern:health": {
+   "sidaama": {
+    "n": 78,
+    "p5": 3.0,
+    "p25": 4.25,
+    "p50": 6.0,
+    "p75": 9.75,
+    "p95": 14.0,
+    "mean": 7.27,
+    "max": 19
+   },
+   "english": {
+    "n": 78,
+    "p5": 3.85,
+    "p25": 5.0,
+    "p50": 8.0,
+    "p75": 12.0,
+    "p95": 20.0,
+    "mean": 9.21,
+    "max": 25
+   }
+  }
+ },
+ "unseen_word_tokens": {
+  "test_bible.sidaama": {
+   "tokens": 21350,
+   "pct_unseen_all_training": 11.3255,
+   "pct_unseen_bible_training": 11.4895
+  },
+  "test_modern.sidaama": {
+   "tokens": 4353,
+   "pct_unseen_all_training": 40.2022,
+   "pct_unseen_bible_training": 48.6561
+  },
+  "test_bible.english": {
+   "tokens": 36132,
+   "pct_unseen_all_training": 0.8829,
+   "pct_unseen_bible_training": 0.9521
+  },
+  "test_modern.english": {
+   "tokens": 5969,
+   "pct_unseen_all_training": 19.1657,
+   "pct_unseen_bible_training": 31.3788
+  }
+ },
+ "pairs_total": 28393
+}
