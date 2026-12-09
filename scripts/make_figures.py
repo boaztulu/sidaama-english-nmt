@@ -13,8 +13,9 @@ Fig. 5, paper/fig_training.pdf: change in test chrF++ of NLLB-200 600M under eac
 
 All figures use the typeface of the manuscript, Computer Modern (matplotlib's cmr10, with cmb10 for
 the bold panel letters and cmsy10 for minus signs), at 8 pt, the size of the captions. They are drawn
-at the text width of the sn-jnl manuscript (130 mm; Fig. 2 at the single-column width of 84 mm), so
-the lettering prints at 8 pt. Grey levels, marker shapes and fills carry every distinction, because
+119 mm wide, the figure width the journal's artwork guidelines give for its page size (Fig. 2 at the
+84 mm column width), and included at natural size, so the lettering prints at 8 pt, and at most 12 pt
+if a figure is enlarged to 174 mm. Grey levels, marker shapes and fills carry every distinction, because
 colour appears only online. A PNG copy at 300 dpi of each figure goes to results/ for checking.
 Every figure is checked by geometry before it is saved: no text may overlap other text, a line, a
 marker, a bar or the legend, and no text may leave the figure.
@@ -39,7 +40,7 @@ from matplotlib.text import Text  # noqa: E402
 
 HERE = Path(__file__).resolve().parent.parent
 MM = 1 / 25.4
-WIDTH = 130.0          # text width of the sn-jnl single-column layout is 31 pc = 130.7 mm
+WIDTH = 119.0          # figure width of the journal's artwork guidelines (the sn-jnl text is 130.7 mm wide)
 INK, DARK, MID, BAND = "#000000", "#404040", "#6e6e6e", "#dedede"
 LW = 0.6               # axes, ticks, box and bar edges
 plt.rcParams.update({"font.family": "serif", "font.serif": ["cmr10"], "mathtext.fontset": "cm",
@@ -202,14 +203,14 @@ def save(fig, name, out, results):
 def fig_corpus(stats):
     """Fig. 1: sentence pairs (a) and words per sentence on each side (b) by part of the corpus."""
     fig = new_figure(WIDTH, 66)
-    a = axes_mm(fig, 34, 10, 36, 47)
-    b = axes_mm(fig, 79, 10, 49, 47, )
+    a = axes_mm(fig, 33, 10, 31, 47)
+    b = axes_mm(fig, 70, 10, 47, 47)
     rows = list(range(len(PARTS)))[::-1]          # first part at the top
     pairs = [stats["pairs"][key] for key, _ in PARTS]
     a.barh(rows, pairs, height=0.5, color=DARK, linewidth=0)
     for y, n in zip(rows, pairs):
         a.annotate(f"{n:,}", (n, y), xytext=(3, 0), textcoords="offset points", va="center", ha="left")
-    a.set_xlim(0, 34000)
+    a.set_xlim(0, 36000)
     a.set_xticks([0, 10000, 20000, 30000], ["0", "10", "20", "30"])
     a.set_yticks(rows, [label for _, label in PARTS])
     a.tick_params(axis="y", length=0)
@@ -290,7 +291,7 @@ def gap_family(system):
 
 def fig_gap(vals):
     """Fig. 3: Bible against modern test chrF++ of every system, one panel per direction."""
-    fig = new_figure(WIDTH, 80)
+    fig = new_figure(WIDTH, 76)
     style = {"small": dict(marker="o", markersize=4.2, markerfacecolor="white", markeredgecolor=INK,
                            label="NLLB-200 600M, fine-tuned"),
              "medium": dict(marker="s", markersize=4.2, markerfacecolor=INK, markeredgecolor=INK,
@@ -303,7 +304,7 @@ def fig_gap(vals):
              "qwen": dict(marker="+", markersize=5.0, markeredgecolor=INK, label="Qwen3-32B, prompted")}
     systems = sorted({s for s, _ in vals if not s.startswith(("E1lr_", "E1sweep_"))})
     for k, direction, title in ((0, "sid2eng", "Sidaama to English"), (1, "eng2sid", "English to Sidaama")):
-        ax = axes_mm(fig, 13 + k * 64, 24, 50, 50)
+        ax = axes_mm(fig, 12 + k * 58, 24, 46, 46)
         ax.plot([0, 70], [0, 70], color=MID, linewidth=LW, linestyle=(0, (4, 3)), zorder=1)
         for fam in ("scratch", "zero", "qwen", "small", "medium", "large"):
             xs = [statistics.mean(vals[(s, f"test_bible.{direction}")]) for s in systems if gap_family(s) == fam]
@@ -321,20 +322,21 @@ def fig_gap(vals):
     handles = [Line2D([], [], linestyle="none", markeredgewidth=0.8, **style[f])
                for f in ("small", "medium", "large", "scratch", "zero", "qwen")]
     handles.append(Line2D([], [], color=MID, linewidth=LW, linestyle=(0, (4, 3)), label="Equal scores"))
-    fig.legend(handles=handles, loc="lower center", bbox_to_anchor=(0.5, 0.012), ncol=3)
+    fig.legend(handles=handles, loc="lower center", bbox_to_anchor=(0.5, 0.012), ncol=3, columnspacing=0.9,
+               handletextpad=0.4)
     return fig
 
 
 def fig_curve(vals):
     """Fig. 4: learning curves of fine-tuned NLLB-200 600M and the Transformer trained from scratch."""
-    fig = new_figure(WIDTH, 95)
+    fig = new_figure(WIDTH, 92)
     lines = (("NLLB-200 600M, fine-tuned", NLLB, {"color": INK, "marker": "o", "linestyle": "-",
                                                      "markerfacecolor": INK, "markersize": 3.5}),
              ("Transformer from scratch", SCRATCH, {"color": MID, "marker": "^", "linestyle": (0, (4, 2)),
                                                     "markerfacecolor": "white", "markersize": 4.2}))
     for k, (tset, direction, title) in enumerate(CONDITIONS):
         row, col = divmod(k, 2)
-        ax = axes_mm(fig, 14 + col * 62, 12 + (1 - row) * 41, 50, 30)
+        ax = axes_mm(fig, 13 + col * 56, 12 + (1 - row) * 40, 46, 29)
         for label, systems, st in lines:
             xs, ys, es = [], [], []
             for n in SIZES:
@@ -372,7 +374,7 @@ def fig_training(vals):
     base = {f"{t}.{d}": statistics.mean(vals[("E1_nllb600", f"{t}.{d}")]) for t, d, _ in CONDITIONS}
     rows = list(range(len(TRAINING)))[::-1]
     for k, (tset, title) in enumerate((("test_bible", "Bible test set"), ("test_modern", "Modern test set"))):
-        ax = axes_mm(fig, 45 + k * 43, 11, 38, 60)
+        ax = axes_mm(fig, 44 + k * 38, 11, 33, 60)
         ax.axvspan(-3, 3, facecolor=BAND, edgecolor="none", zorder=0, gid="background")
         ax.axvline(0, color=INK, linewidth=LW, zorder=1)
         # The open square is drawn first and is larger, so that a filled circle at the same place
@@ -396,7 +398,7 @@ def fig_training(vals):
                Line2D([], [], linestyle="none", marker="s", markerfacecolor="white", markeredgecolor=INK,
                       markersize=4.8, markeredgewidth=0.8, label="English to Sidaama"),
                Patch(facecolor=BAND, edgecolor="none", label="Within three points")]
-    fig.legend(handles=handles, loc="upper right", bbox_to_anchor=(126 / WIDTH, 0.995), ncol=3,
+    fig.legend(handles=handles, loc="upper right", bbox_to_anchor=(115 / WIDTH, 0.995), ncol=3,
                handleheight=0.9)
     return fig
 
